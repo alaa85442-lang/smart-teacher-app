@@ -20,9 +20,6 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
@@ -40,3 +37,4 @@ jobs:
         with:
           name: Smart-Teacher-APK
           path: smart_teacher_android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
